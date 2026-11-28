@@ -22,14 +22,14 @@ ENV/
 *credentials*.json
 *secret*.json
 
-# Local runtime storage, uploads, datasets & dev databases
-data/
-datasets/
-storage/
-uploads/
-pgdata/
-tmp/
-temp/
+# Local runtime storage, uploads, datasets & dev databases (root-anchored so app/infrastructure/storage is tracked)
+/data/
+/datasets/
+/storage/
+/uploads/
+/pgdata/
+/tmp/
+/temp/
 *.db
 *.sqlite
 *.sqlite3
@@ -46,7 +46,7 @@ temp/
 
 # Logs & IDE metadata
 *.log
-logs/
+/logs/
 .vscode/
 .idea/
 .DS_Store
